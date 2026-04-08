@@ -1,0 +1,99 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+/* Container Card */
+.container {
+  width: 350px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #2f4f57;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 153, 0, 0.6);
+  text-align: center;
+}
+
+/* Headings */
+h2 {
+  color: #ffa726;
+  margin-bottom: 20px;
+  user-select: none; /* prevent text selection */
+}
+
+/* SAME WIDTH FOR INPUTS & BUTTONS */
+input,
+button {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  box-sizing: border-box; /* important */
+  font-size: 14px;
+}
+
+/* Input Styling */
+input {
+  background: #e0e0e0;
+  outline: none;
+}
+
+/* Button Styling */
+button {
+  background: linear-gradient(to right, #ff8c00, #ff5252);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* 🔥 HOVER ANIMATION */
+button:hover {
+  transform: scale(1.08) translateY(-2px);
+  box-shadow: 0 12px 25px rgba(255, 140, 0, 0.7);
+}
+
+/* 🔥 CLICK EFFECT */
+button:active {
+  transform: scale(0.98);
+}
+
+/* ❌ REMOVE EDIT CURSOR FROM EVERYWHERE */
+* {
+  cursor: default;
+}
+
+/* ✅ ALLOW TEXT CURSOR ONLY IN INPUTS */
+input {
+  cursor: text;
+}
+
+/* Optional: Paragraph text (for read/delete display) */
+p {
+  color: white;
+  margin: 5px 0;
+}
+/* Student Card Styling */
+.student-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 12px;
+  text-align: left;
+  color: white;
+  transition: 0.3s;
+}
+
+/* Hover effect for cards */
+.student-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(255, 140, 0, 0.4);
+}
+
+/* Text spacing */
+.student-card p {
+  margin: 5px 0;
+}
